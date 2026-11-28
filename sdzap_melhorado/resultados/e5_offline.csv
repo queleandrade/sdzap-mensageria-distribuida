@@ -1,0 +1,7 @@
+version,rep,sent,stored,stored_node_killed,fetched_from,delivered_ok,delivery_rate_pct,fetch_seconds
+original,1,50,0,False,,0,0.0,0.0
+original,2,50,0,False,,0,0.0,0.0
+original,3,50,0,False,,0,0.0,0.0
+multi,1,50,50,True,sn3,50,100.0,0.014645499999460299
+multi,2,50,50,True,sn3,50,100.0,0.014068500000576023
+multi,3,50,50,True,sn3,50,100.0,0.014627699994889554

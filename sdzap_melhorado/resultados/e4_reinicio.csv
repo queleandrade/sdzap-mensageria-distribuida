@@ -1,0 +1,4 @@
+version,rep,users_total,changed_while_down,divergent_entries,converged,convergence_s,observed_for_s
+multi,1,121,40,0,True,0.274204399996961,15.0
+multi,2,121,40,0,True,0.2880613000015728,15.0
+multi,3,121,40,0,True,0.2868270999970264,15.0

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.db
+chaves/
+experimentos_log*.txt

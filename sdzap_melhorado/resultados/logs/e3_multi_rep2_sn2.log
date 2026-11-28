@@ -1,0 +1,39 @@
+21:24:47 sn2 escutando em 0.0.0.0:7101 (UDP)
+21:24:47 ativos: sn2 · líder (eleição simplificada): sn2
+21:24:47 sincronização: 0 usuários e 0 mensagens enviados a sn3
+21:24:49 login: u0001 em 127.0.0.1
+21:24:49 login: u0004 em 127.0.0.1
+21:24:49 login: u0007 em 127.0.0.1
+21:24:49 login: u0010 em 127.0.0.1
+21:24:49 login: u0013 em 127.0.0.1
+21:24:49 login: u0016 em 127.0.0.1
+21:24:49 login: u0019 em 127.0.0.1
+21:24:49 login: u0022 em 127.0.0.1
+21:24:49 login: u0025 em 127.0.0.1
+21:24:49 login: u0028 em 127.0.0.1
+21:24:49 login: u0031 em 127.0.0.1
+21:24:49 login: u0034 em 127.0.0.1
+21:24:49 login: u0037 em 127.0.0.1
+21:24:49 login: u0040 em 127.0.0.1
+21:24:49 login: u0043 em 127.0.0.1
+21:24:49 login: u0046 em 127.0.0.1
+21:24:49 ativos: sn1,sn2,sn3 · líder (eleição simplificada): sn1
+21:24:49 login: u0049 em 127.0.0.1
+21:24:49 login: u0052 em 127.0.0.1
+21:24:49 login: u0055 em 127.0.0.1
+21:24:49 login: u0058 em 127.0.0.1
+21:24:49 login: u0061 em 127.0.0.1
+21:24:49 login: u0064 em 127.0.0.1
+21:24:49 login: u0067 em 127.0.0.1
+21:24:49 login: u0070 em 127.0.0.1
+21:24:49 login: u0073 em 127.0.0.1
+21:24:49 login: u0076 em 127.0.0.1
+21:24:49 login: u0079 em 127.0.0.1
+21:24:49 login: u0082 em 127.0.0.1
+21:24:49 login: u0085 em 127.0.0.1
+21:24:49 login: u0088 em 127.0.0.1
+21:24:49 login: u0091 em 127.0.0.1
+21:24:49 login: u0094 em 127.0.0.1
+21:24:49 login: u0097 em 127.0.0.1
+21:25:10 ativos: sn2 · líder (eleição simplificada): sn2
+21:25:12 ativos: sn1,sn2,sn3 · líder (eleição simplificada): sn1
